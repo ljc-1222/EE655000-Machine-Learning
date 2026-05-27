@@ -1,0 +1,30 @@
+# Python runtime artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local virtual environments
+.venv/
+venv/
+env/
+*_venv/
+
+# OS and editor metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+*:Zone.Identifier
+.vscode/
+.idea/
+*.docx
+
+# Temporary local files
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
