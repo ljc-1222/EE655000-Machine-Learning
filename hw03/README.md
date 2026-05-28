@@ -39,7 +39,7 @@ Install Python 3.10+ and these packages:
 
 How to Run
 ----------
-From the `hw3` directory:
+From the `hw03` directory:
 `python HW3.py`
 
 Expected Output
@@ -62,5 +62,5 @@ Notes
 - The posterior prediction figure uses the first 100 training observations of
   the `Duration` feature and draws 12 posterior sample lines.
 - The script reads CSV files relative to `HW3.py`, but generated PNG files are
-  saved to the current working directory. Run from the `hw3` directory to keep
+  saved to the current working directory. Run from the `hw03` directory to keep
   the generated figures there.

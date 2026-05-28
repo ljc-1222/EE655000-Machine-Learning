@@ -34,7 +34,7 @@ Install Python 3.10+ and these packages:
 
 How to Run
 ----------
-From the `hw1` directory:
+From the `hw01` directory:
 `python HW1.py`
 
 Expected Output
